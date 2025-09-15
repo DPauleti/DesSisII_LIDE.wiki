@@ -1,7 +1,8 @@
 Tela inicial do usuário com os botões "Reservar sala" e "Ver agendamentos":
 <img width="555" alt="image" src="https://github.com/user-attachments/assets/6a2d847d-57b4-4f9e-a54e-096144f8b0e2" />
 
-Page "Reservar sala" com um calendário visual e seletores referentes a dia, mês e horário do agendamento da sala. Além da lista salas disponíveis para este horário.
+Page "Reservar sala" com um calendário visual e seletores referentes a dia, mês e horário do agendamento da sala. 
+Além da lista salas disponíveis para este horário.
 <img width="817" alt="image" src="https://github.com/user-attachments/assets/6855c276-5b58-41ea-b050-b64eacc9ff92" />
 
 Page "Ver agendamentos" com duas listas de registros dos agendamentos:
