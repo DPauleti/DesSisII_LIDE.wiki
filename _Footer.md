@@ -1,4 +1,3 @@
----
 
 **Tela inicial do usuário com os botões "Reservar sala" e "Ver agendamentos":**
 <img width="555" alt="image" src="https://github.com/user-attachments/assets/6a2d847d-57b4-4f9e-a54e-096144f8b0e2" />
