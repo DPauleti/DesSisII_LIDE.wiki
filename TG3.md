@@ -21,31 +21,31 @@
 8.	O sistema deve permitir que o administrador configure bloqueios automáticos ou recorrentes
 
 Segurança
-•	Toda utilização requer autenticação de usuário com login da faculdade
-•	Autenticação em dois fatores para administradores.
-•	Apenas administradores podem visualizar as áreas de relatórios e bloquear salas
-•	Alunos não podem acessar a identidade de outro aluno que fez uma reserva
+* Toda utilização requer autenticação de usuário com login da faculdade
+* Autenticação em dois fatores para administradores.
+* Apenas administradores podem visualizar as áreas de relatórios e bloquear salas
+* Alunos não podem acessar a identidade de outro aluno que fez uma reserva
 
 Usabilidade
-•	Interface simples, intuitiva e visível a um metro de distância.
-•	Evitar cores que causem confusão para daltônicos.
-•	Alertas de confirmação e cancelamento são acompanhadas por sons
-•	Ao fim da criação, alteração, ou cancelamento de uma reserva, o sistema abrirá uma janela de pop-up para o usuário confirmar a ação, evitando ações acidentais
+* Interface simples, intuitiva e visível a um metro de distância.
+* Evitar cores que causem confusão para daltônicos.
+* Alertas de confirmação e cancelamento são acompanhadas por sons
+* Ao fim da criação, alteração, ou cancelamento de uma reserva, o sistema abrirá uma janela de pop-up para o usuário confirmar a ação, evitando ações acidentais
 
 Confiabilidade
-•	Em caso de falha de serviços externos (como autorização), o sistema deve salvar os dados localmente e prosseguir
-•	O aluno será notificado caso sua reserva seja cancelada por bloqueio, e terá prioridade para criar uma nova reserva
+* Em caso de falha de serviços externos (como autorização), o sistema deve salvar os dados localmente e prosseguir
+* O aluno será notificado caso sua reserva seja cancelada por bloqueio, e terá prioridade para criar uma nova reserva
 
 Desempenho
-•	Operações de reserva devem ser concluídas em menos de 10 segundos em 90% das vezes.
-•	A consulta de reserva do aluno deve ser acessada em menos de 10 segundos
-•	O sistema deve gerar os relatórios em menos de 1 minuto
-•	
+* Operações de reserva devem ser concluídas em menos de 10 segundos em 90% das vezes.
+* A consulta de reserva do aluno deve ser acessada em menos de 10 segundos
+* O sistema deve gerar os relatórios em menos de 1 minuto
+
 Regras de Negócio
-•	Uma sala só pode ser reservada se estiver livre no horário selecionado.
-•	Reservas devem respeitar os horários de funcionamento da instituição.
-•	Reservas devem respeitar o horário de outras reservas e bloqueios
-•	Reservas não podem durar mais que 2 horas ou menos que 30 minutos
-•	Cancelamentos só podem ser feitos até 2 horas antes do uso.
-•	O bloqueio de sala pelo administrador tem prioridade sobre qualquer reserva.
-•	Cada usuário pode reservar no máximo uma sala por vez.
+* Uma sala só pode ser reservada se estiver livre no horário selecionado.
+* Reservas devem respeitar os horários de funcionamento da instituição.
+* Reservas devem respeitar o horário de outras reservas e bloqueios
+* Reservas não podem durar mais que 2 horas ou menos que 30 minutos
+* Cancelamentos só podem ser feitos até 2 horas antes do uso.
+* O bloqueio de sala pelo administrador tem prioridade sobre qualquer reserva.
+* Cada usuário pode reservar no máximo uma sala por vez.
