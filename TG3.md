@@ -1,9 +1,15 @@
 •	Reserva de salas por usuários (selecionar data, horário e sala).
+
 •	Cancelamento de reservas.
+
 •	Visualização dos agendamentos ativos.
+
 •	Bloqueio de salas pelo administrador.
+
 •	Geração de relatórios e estatísticas de utilização.
+
 •	Notificação ao usuário sobre confirmação ou erro.
+
 
 1.	O sistema deve permitir que usuários realizem login para acessar as funcionalidades.
 2.	O sistema deve permitir que o usuário reserve uma sala escolhendo data, horário e sala disponível.
